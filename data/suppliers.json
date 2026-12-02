@@ -1,0 +1,14 @@
+[
+  {
+    "supplier_id": "s1",
+    "name": "Acme Foods",
+    "lead_time": 3,
+    "contact": "acme@example.com"
+  },
+  {
+    "supplier_id": "s2",
+    "name": "Farm Fresh",
+    "lead_time": 2,
+    "contact": "farm@example.com"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "item_id": "milk",
+    "name": "Milk",
+    "quantity": 3,
+    "reorder_point": 5,
+    "reorder_amount": 10,
+    "lead_time": 2,
+    "supplier_id": "s1"
+  },
+  {
+    "item_id": "rice",
+    "name": "Rice",
+    "quantity": 55,
+    "reorder_point": 10,
+    "reorder_amount": 20,
+    "lead_time": 5,
+    "supplier_id": "s1"
+  },
+  {
+    "item_id": "eggs",
+    "name": "Eggs",
+    "quantity": 12,
+    "reorder_point": 15,
+    "reorder_amount": 30,
+    "lead_time": 3,
+    "supplier_id": "s2"
+  }
+]
